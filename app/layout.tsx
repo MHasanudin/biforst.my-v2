@@ -17,6 +17,20 @@ export const metadata: Metadata = {
   creator: 'Biforst Sdn Bhd',
   publisher: 'Biforst Sdn Bhd',
   robots: 'index, follow',
+  metadataBase: new URL('https://biforst.my'),
+  alternates: {
+    canonical: '/',
+  },
+  icons: {
+    icon: [
+      { url: '/favicon.svg', type: 'image/svg+xml' },
+      { url: '/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
+      { url: '/favicon-32x32.png', sizes: '32x32', type: 'image/png' },
+    ],
+    apple: [{ url: '/apple-touch-icon.png', sizes: '180x180', type: 'image/png' }],
+    shortcut: '/favicon.ico',
+  },
+  manifest: '/site.webmanifest',
   openGraph: {
     type: 'website',
     locale: 'en_MY',
@@ -24,11 +38,24 @@ export const metadata: Metadata = {
     title: 'Biforst - Smart Reefer Container Rental',
     description: 'Reliable refrigerated container rentals and cold chain logistics across Malaysia',
     siteName: 'Biforst',
+    images: [
+      {
+        url: '/og-image.png',
+        width: 1200,
+        height: 630,
+        alt: 'Biforst - Smart Reefer Container Rental',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Biforst - Smart Reefer Container Rental',
     description: 'Reliable refrigerated container rentals and cold chain logistics across Malaysia',
+    images: ['/og-image.png'],
+  },
+  verification: {
+    // google: 'your-google-verification-code',
+    // bing: 'your-bing-verification-code',
   },
 }
 

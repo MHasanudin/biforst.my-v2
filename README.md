@@ -3,7 +3,8 @@
 ## 🚀 Quick Start
 
 ### Prerequisites
-- **Node.js** 18.0+ 
+
+- **Node.js** 18.0+
 - **pnpm** 8.0+ (recommended) atau npm/yarn
 - **Git** untuk version control
 
@@ -28,6 +29,7 @@ pnpm dev
 ## 🛠️ Development Commands
 
 ### Core Commands
+
 ```bash
 # Development server (http://localhost:3000)
 pnpm dev
@@ -54,6 +56,7 @@ pnpm pre-commit
 ```
 
 ### Advanced Commands
+
 ```bash
 # Clean build artifacts
 pnpm clean
@@ -98,12 +101,14 @@ biforst-my-v2/
 ## 🔧 Environment Setup
 
 ### Required Environment Variables
+
 ```bash
 # Copy .env.example to .env.local
 cp .env.example .env.local
 ```
 
 ### Key Variables
+
 ```bash
 # App Configuration
 NEXT_PUBLIC_APP_NAME="Biforst Container Rental"
@@ -117,6 +122,7 @@ NODE_ENV="development"
 ## 🚀 Deployment
 
 ### Vercel (Recommended)
+
 ```bash
 # Install Vercel CLI
 npm i -g vercel
@@ -129,6 +135,7 @@ vercel --prod
 ```
 
 ### Docker
+
 ```bash
 # Build Docker image
 docker build -t biforst-app .
@@ -138,6 +145,7 @@ docker run -p 3000:3000 biforst-app
 ```
 
 ### Manual Deployment
+
 ```bash
 # Build for production
 pnpm build
@@ -149,6 +157,7 @@ pnpm start
 ## 🔍 Development Workflow
 
 ### 1. Feature Development
+
 ```bash
 # Create feature branch
 git checkout -b feature/new-feature
@@ -166,6 +175,7 @@ git push origin feature/new-feature
 ```
 
 ### 2. Code Quality
+
 ```bash
 # Before committing, always run:
 pnpm lint:fix     # Fix linting issues
@@ -175,6 +185,7 @@ pnpm build        # Ensure build works
 ```
 
 ### 3. Testing (when implemented)
+
 ```bash
 # Run tests
 pnpm test
@@ -191,6 +202,7 @@ pnpm test:coverage
 ### Common Issues
 
 **Port already in use:**
+
 ```bash
 # Kill process using port 3000
 lsof -ti:3000 | xargs kill -9
@@ -200,6 +212,7 @@ pnpm dev -- -p 3001
 ```
 
 **Node modules issues:**
+
 ```bash
 # Clean install
 rm -rf node_modules
@@ -208,6 +221,7 @@ pnpm install
 ```
 
 **TypeScript errors:**
+
 ```bash
 # Check types
 pnpm type-check

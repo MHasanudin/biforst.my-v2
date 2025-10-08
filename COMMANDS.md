@@ -2,18 +2,19 @@
 
 ## Quick Commands Summary
 
-| Command | Description | When to Use |
-|---------|-------------|-------------|
-| `pnpm dev` | Development server | Daily development |
-| `pnpm build` | Production build | Before deployment |
-| `pnpm start` | Production server | After build |
-| `pnpm lint:fix` | Fix code issues | Before commit |
-| `pnpm format` | Format code | Before commit |
-| `pnpm pre-commit` | All quality checks | Before commit |
+| Command           | Description        | When to Use       |
+| ----------------- | ------------------ | ----------------- |
+| `pnpm dev`        | Development server | Daily development |
+| `pnpm build`      | Production build   | Before deployment |
+| `pnpm start`      | Production server  | After build       |
+| `pnpm lint:fix`   | Fix code issues    | Before commit     |
+| `pnpm format`     | Format code        | Before commit     |
+| `pnpm pre-commit` | All quality checks | Before commit     |
 
 ## 🔥 Development Commands
 
 ### Start Development
+
 ```bash
 # Standard development (most common)
 pnpm dev
@@ -29,6 +30,7 @@ NODE_ENV=development pnpm dev
 ```
 
 ### Development with Debugging
+
 ```bash
 # With inspector (for debugging)
 NODE_OPTIONS='--inspect' pnpm dev
@@ -43,6 +45,7 @@ DEBUG=* pnpm dev
 ## 🏗️ Build Commands
 
 ### Production Build
+
 ```bash
 # Standard build
 pnpm build
@@ -58,6 +61,7 @@ pnpm clean && pnpm build
 ```
 
 ### Build Verification
+
 ```bash
 # Build and immediately start
 pnpm build && pnpm start
@@ -69,6 +73,7 @@ pnpm build && ls -la .next/static/chunks/
 ## 🚀 Production Commands
 
 ### Start Production Server
+
 ```bash
 # Standard production start
 pnpm start
@@ -83,6 +88,7 @@ pm2 start "pnpm start" --name biforst-app
 ## 🔍 Quality Assurance Commands
 
 ### Linting
+
 ```bash
 # Check for issues
 pnpm lint
@@ -95,6 +101,7 @@ pnpm lint -- --file components/**/*.tsx
 ```
 
 ### Formatting
+
 ```bash
 # Format all files
 pnpm format
@@ -107,6 +114,7 @@ npx prettier --write "components/**/*.tsx"
 ```
 
 ### Type Checking
+
 ```bash
 # Check TypeScript types
 pnpm type-check
@@ -119,6 +127,7 @@ npx tsc --noEmit components/ui/button.tsx
 ```
 
 ### Pre-commit Checks
+
 ```bash
 # Run all quality checks
 pnpm pre-commit
@@ -132,6 +141,7 @@ pnpm type-check
 ## 🧹 Maintenance Commands
 
 ### Cleanup
+
 ```bash
 # Clean build artifacts
 pnpm clean
@@ -145,6 +155,7 @@ rm -rf .next/cache
 ```
 
 ### Package Management
+
 ```bash
 # Update dependencies
 pnpm update
@@ -175,17 +186,20 @@ docker run --env-file .env.local -p 3000:3000 biforst-app
 ## 🔧 Environment-Specific Commands
 
 ### Development
+
 ```bash
 NODE_ENV=development pnpm dev
 ```
 
 ### Staging
+
 ```bash
 NODE_ENV=staging pnpm build
 NODE_ENV=staging pnpm start
 ```
 
 ### Production
+
 ```bash
 NODE_ENV=production pnpm build
 NODE_ENV=production pnpm start
@@ -194,6 +208,7 @@ NODE_ENV=production pnpm start
 ## 🚨 Emergency Commands
 
 ### When Things Break
+
 ```bash
 # Nuclear option - fresh start
 rm -rf node_modules .next pnpm-lock.yaml
@@ -208,6 +223,7 @@ lsof -ti:3000 | xargs kill -9
 ```
 
 ### Performance Issues
+
 ```bash
 # Analyze bundle size
 pnpm analyze
@@ -222,6 +238,7 @@ rm -rf .next/cache
 ## 💡 Pro Tips
 
 ### Daily Workflow
+
 ```bash
 # Morning routine
 git pull
@@ -235,6 +252,7 @@ git commit -m "feat: your message"
 ```
 
 ### Performance Monitoring
+
 ```bash
 # Check bundle size after changes
 pnpm build && npx bundlesize
@@ -244,6 +262,7 @@ npx lighthouse-ci --upload.target=filesystem
 ```
 
 ### Debugging
+
 ```bash
 # Debug build issues
 DEBUG=next:* pnpm build
